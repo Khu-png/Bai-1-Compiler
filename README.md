@@ -14,8 +14,7 @@ Cả 3 file phải nằm cùng thư mục với Makefile.
 1. Mở Command Prompt tại thư mục chứa project.  
 2. Biên dịch chương trình:
 
-command Makefile
-make
+command Makefile : make
 
 Chạy chương trình:
 Bai1.exe
